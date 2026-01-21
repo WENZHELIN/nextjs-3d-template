@@ -7,3 +7,13 @@ export { Experience } from "./Experience";
 export { Model } from "./Model";
 export { Lights } from "./Lights";
 export { Camera, useCameraControls } from "./Camera";
+
+// Scroll animation components (feature/scroll)
+// Requires: pnpm add gsap @gsap/react
+export {
+  ScrollScene,
+  ScrollContent,
+  Scroll,
+  ScrollSection,
+  AnimatedScrollGroup,
+} from "./scroll";
