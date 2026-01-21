@@ -3,13 +3,13 @@ const nextConfig = {
   // Enable React strict mode for better development experience
   reactStrictMode: true,
 
-  // Webpack configuration for custom loaders (used in feature branches)
+  // Webpack configuration for custom loaders
   webpack: (config, { isServer }) => {
-    // GLSL shader support (enabled in feature/shaders branch)
-    // config.module.rules.push({
-    //   test: /\.(glsl|vs|fs|vert|frag)$/,
-    //   use: ['raw-loader', 'glslify-loader'],
-    // });
+    // GLSL shader support
+    config.module.rules.push({
+      test: /\.(glsl|vs|fs|vert|frag)$/,
+      use: ["raw-loader", "glslify-loader"],
+    });
 
     return config;
   },

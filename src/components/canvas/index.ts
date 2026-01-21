@@ -7,3 +7,10 @@ export { Experience } from "./Experience";
 export { Model } from "./Model";
 export { Lights } from "./Lights";
 export { Camera, useCameraControls } from "./Camera";
+
+// Shader materials (feature/shaders)
+export {
+  CustomShaderMaterial,
+  NoiseMaterial,
+  GradientMaterial,
+} from "./materials";
