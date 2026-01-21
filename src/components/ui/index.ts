@@ -11,6 +11,5 @@ export {
 } from "./Card";
 export { Input, Textarea, type InputProps, type TextareaProps } from "./Input";
 
-// Feature branch components (require additional dependencies)
-// ChatInterface is available after: pnpm add ai @ai-sdk/openai
-// Import directly from "./ChatInterface" after installing dependencies
+// Feature branch components (available after merging feature branches):
+// - ChatInterface (feature/ai)

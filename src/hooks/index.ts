@@ -2,15 +2,6 @@
 export { useAuth } from "./useAuth";
 export { useModels } from "./useModels";
 
-// Feature branch hooks (require additional dependencies)
-// feature/scroll: pnpm add gsap @gsap/react
-export {
-  useScrollAnimation,
-  useParallax,
-  useFadeIn,
-  useScaleIn,
-  useStaggerAnimation,
-} from "./useScrollAnimation";
-
-// feature/physics: pnpm add @react-three/rapier
-export { usePhysicsBody, useCharacterController } from "./usePhysics";
+// Feature branch hooks (available after merging feature branches):
+// - useScrollAnimation, useParallax, useFadeIn (feature/scroll)
+// - usePhysicsBody, useCharacterController (feature/physics)
