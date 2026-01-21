@@ -17,6 +17,7 @@
     "@aws-sdk/s3-request-presigner": "^3.700.0",
     "@react-three/drei": "^9.117.0",
     "@react-three/fiber": "^8.17.0",
+    "@react-three/xr": "^6.4.0",
     "@supabase/ssr": "^0.5.2",
     "@supabase/supabase-js": "^2.47.0",
     "clsx": "^2.1.1",
