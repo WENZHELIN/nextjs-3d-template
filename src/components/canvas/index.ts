@@ -7,3 +7,12 @@ export { Experience } from "./Experience";
 export { Model } from "./Model";
 export { Lights } from "./Lights";
 export { Camera, useCameraControls } from "./Camera";
+
+// Audio visualization components (feature/audio)
+// Requires: pnpm add tone
+export {
+  AudioAnalyzer,
+  useAudioContext,
+  AudioVisualizer,
+  AudioSphere,
+} from "./audio";
