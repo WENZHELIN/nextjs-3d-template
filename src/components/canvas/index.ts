@@ -7,3 +7,10 @@ export { Experience } from "./Experience";
 export { Model } from "./Model";
 export { Lights } from "./Lights";
 export { Camera, useCameraControls } from "./Camera";
+
+// Particle systems (feature/particles)
+export {
+  GPUParticles,
+  InstancedParticles,
+  PointsParticles,
+} from "./particles";
